@@ -1,26 +1,37 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --brand-primary: #0f2a4a;
+  --brand-secondary: #006699;
+  --brand-accent: #ff6600;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-pattern {
+  background-color: var(--brand-primary);
+  background-image: linear-gradient(rgba(15, 42, 74, 0.9), rgba(15, 42, 74, 0.8)), url("https://placehold.co/1920x1080/eeeeee/cccccc?text=Arquitetura+e+Obras");
+  background-size: cover;
+  background-position: center;
 }

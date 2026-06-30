@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONSTRUHORIZONT - Fiscalização e Arquitetura</title>
+    <!-- Carregando Tailwind CSS para estilização rápida e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonte Inter para um visual limpo e moderno -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Cor principal da marca baseada no logo azul escuro */
+        .bg-brand-primary { background-color: #0F2A4A; }
+        .text-brand-primary { color: #0F2A4A; }
+        /* Cor secundária baseada no azul mais claro */
+        .bg-brand-secondary { background-color: #006699; }
+        .text-brand-secondary { color: #006699; }
+        /* Laranja de destaque (inspirado nos coletes) */
+        .bg-brand-accent { background-color: #FF6600; }
+        .text-brand-accent { color: #FF6600; }
+        
+        .hero-pattern {
+            background-color: #0F2A4A;
+            background-image: linear-gradient(rgba(15, 42, 74, 0.9), rgba(15, 42, 74, 0.8)), url('https://placehold.co/1920x1080/eeeeee/cccccc?text=Arquitetura+e+Obras');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <!-- Logo (Representação simplificada em CSS/HTML) -->
+                    <div class="flex-shrink-0 flex items-center gap-3">
+                        <div class="text-brand-primary text-3xl font-bold tracking-tighter flex items-end">
+                            <i class="fa-solid fa-building mr-2 text-brand-secondary"></i>
+                            <div>
+                                CONSTRU<span class="text-brand-secondary">HORIZONT</span>
+                                <div class="text-xs font-semibold tracking-widest uppercase mt-0.5 text-gray-500">Fiscalização e Arquitetura</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-brand-secondary px-3 py-2 rounded-md text-sm font-medium transition">Início</a>
+                    <a href="#sobre" class="text-gray-600 hover:text-brand-secondary px-3 py-2 rounded-md text-sm font-medium transition">Sobre Nós</a>
+                    <a href="#servicos" class="text-gray-600 hover:text-brand-secondary px-3 py-2 rounded-md text-sm font-medium transition">Serviços</a>
+                    <a href="#projetos" class="text-gray-600 hover:text-brand-secondary px-3 py-2 rounded-md text-sm font-medium transition">Projetos</a>
+                    <a href="#contato" class="bg-brand-accent text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-orange-600 transition shadow-lg">Fale Conosco</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-brand-primary focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brand-secondary hover:bg-gray-50">Início</a>
+                <a href="#sobre" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brand-secondary hover:bg-gray-50">Sobre Nós</a>
+                <a href="#servicos" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brand-secondary hover:bg-gray-50">Serviços</a>
+                <a href="#projetos" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-brand-secondary hover:bg-gray-50">Projetos</a>
+                <a href="#contato" class="block px-3 py-2 text-base font-medium text-brand-accent font-bold hover:bg-gray-50">Fale Conosco</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern pt-32 pb-20 md:pt-48 md:pb-32 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:w-2/3">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    Excelência em <span class="text-brand-accent">Fiscalização</span> e <span class="text-blue-300">Arquitetura</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl">
+                    Garantimos a qualidade, segurança e inovação do seu projeto, desde a concepção arquitetônica até a entrega final da obra.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#servicos" class="bg-brand-accent hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full text-center transition shadow-lg">
+                        Conheça Nossos Serviços
+                    </a>
+                    <a href="#contato" class="bg-transparent border-2 border-white hover:bg-white hover:text-brand-primary text-white font-bold py-3 px-8 rounded-full text-center transition">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós Section -->
+    <section id="sobre" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="https://placehold.co/800x600/0F2A4A/FFFFFF?text=Engenheiros+Trabalhando" alt="Equipe Construhorizont" class="rounded-lg shadow-xl w-full object-cover h-96">
+                </div>
+                <div class="lg:w-1/2">
+                    <h4 class="text-brand-secondary font-bold tracking-wider uppercase text-sm mb-2">Quem Somos</h4>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Compromisso com a Visão e Execução Perfeita</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        A <strong>CONSTRUHORIZONT</strong> é uma empresa especializada em unir a criatividade da arquitetura com o rigor técnico da fiscalização de obras. Nossa missão é garantir que cada traço projetado seja construído com os mais altos padrões de qualidade.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Com uma equipe multidisciplinar de arquitetos, engenheiros e fiscais experientes, atuamos de forma transparente e dedicada para proteger o investimento dos nossos clientes e assegurar a durabilidade e funcionalidade de cada empreendimento.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="border-l-4 border-brand-accent pl-4">
+                            <h3 class="text-2xl font-bold text-brand-primary">15+</h3>
+                            <p class="text-sm text-gray-500">Anos de Experiência</p>
+                        </div>
+                        <div class="border-l-4 border-brand-secondary pl-4">
+                            <h3 class="text-2xl font-bold text-brand-primary">200+</h3>
+                            <p class="text-sm text-gray-500">Projetos Concluídos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h4 class="text-brand-secondary font-bold tracking-wider uppercase text-sm mb-2">Áreas de Atuação</h4>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Nossos Serviços</h2>
+                <p class="text-gray-600">Oferecemos soluções completas para garantir o sucesso do seu empreendimento, do papel à realidade.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Serviço 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-brand-secondary">
+                    <div class="w-14 h-14 bg-blue-50 text-brand-secondary rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Projetos de Arquitetura</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Desenvolvimento de projetos arquitetônicos residenciais, comerciais e corporativos, focados em estética, funcionalidade e sustentabilidade.
+                    </p>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-brand-accent">
+                    <div class="w-14 h-14 bg-orange-50 text-brand-accent rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Fiscalização de Obras</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Acompanhamento rigoroso da execução da obra, garantindo o cumprimento do projeto, normas técnicas, prazos e controle de custos.
+                    </p>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-brand-primary">
+                    <div class="w-14 h-14 bg-gray-100 text-brand-primary rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Gestão e Coordenação</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Gerenciamento completo do projeto, coordenando diferentes especialidades (estrutural, elétrica, hidráulica) para uma execução harmoniosa.
+                    </p>
+                </div>
+                 <!-- Serviço 4 -->
+                 <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-brand-primary">
+                    <div class="w-14 h-14 bg-gray-100 text-brand-primary rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-file-signature"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Laudos e Vistorias</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Emissão de laudos técnicos, vistorias cautelares de vizinhança e análises de patologias construtivas com emissão de relatórios detalhados.
+                    </p>
+                </div>
+                 <!-- Serviço 5 -->
+                 <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-brand-secondary">
+                    <div class="w-14 h-14 bg-blue-50 text-brand-secondary rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Arquitetura de Interiores</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Planejamento e design de espaços internos, otimizando o conforto, a iluminação e a escolha de materiais de acabamento.
+                    </p>
+                </div>
+                 <!-- Serviço 6 -->
+                 <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-brand-accent">
+                    <div class="w-14 h-14 bg-orange-50 text-brand-accent rounded-lg flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Consultoria Técnica</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Assessoria para tomada de decisões estratégicas em investimentos imobiliários, viabilidade de projetos e adequação a normas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos Recentes -->
+    <section id="projetos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h4 class="text-brand-secondary font-bold tracking-wider uppercase text-sm mb-2">Portfólio</h4>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">Projetos em Destaque</h2>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#" class="text-brand-primary font-semibold hover:text-brand-secondary flex items-center gap-2">
+                        Ver todos os projetos <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Projeto 1 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer">
+                    <img src="https://placehold.co/600x400/222222/FFFFFF?text=Edificio+Comercial" alt="Projeto 1" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-primary/90 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-accent text-sm font-bold mb-1">Fiscalização</span>
+                        <h3 class="text-white text-xl font-bold">Edifício Comercial Horizonte</h3>
+                    </div>
+                </div>
+                
+                <!-- Projeto 2 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer">
+                    <img src="https://placehold.co/600x400/333333/FFFFFF?text=Residencia+Moderna" alt="Projeto 2" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-primary/90 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-blue-300 text-sm font-bold mb-1">Arquitetura</span>
+                        <h3 class="text-white text-xl font-bold">Residência Vila Nova</h3>
+                    </div>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer">
+                    <img src="https://placehold.co/600x400/444444/FFFFFF?text=Reforma+Corporativa" alt="Projeto 3" class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-primary/90 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-gray-300 text-sm font-bold mb-1">Arquitetura & Fiscalização</span>
+                        <h3 class="text-white text-xl font-bold">Sede Corporativa Tech</h3>
+                    </div>
+                </div>
+            </div>
+             <div class="mt-8 text-center md:hidden">
+                <a href="#" class="inline-block bg-gray-100 text-brand-primary font-bold py-2 px-6 rounded-full hover:bg-gray-200 transition">
+                    Ver todos os projetos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="py-20 bg-brand-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h4 class="text-brand-accent font-bold tracking-wider uppercase text-sm mb-2">Fale Conosco</h4>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Pronto para iniciar seu projeto?</h2>
+                    <p class="text-gray-300 mb-8 leading-relaxed">
+                        Nossa equipe está preparada para entender suas necessidades e apresentar a melhor solução em arquitetura e fiscalização para a sua obra.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center text-brand-accent flex-shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Nosso Escritório</h4>
+                                <p class="text-gray-400">Av. Principal, 1000 - Centro Comercial<br>Luanda, Angola</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center text-brand-accent flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Telefone</h4>
+                                <p class="text-gray-400">+244 900 000 000</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center text-brand-accent flex-shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">E-mail</h4>
+                                <p class="text-gray-400">contato@construhorizont.co.ao</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário -->
+                <div class="bg-white rounded-xl p-8 text-gray-800 shadow-2xl">
+                    <h3 class="text-2xl font-bold mb-6 text-brand-primary">Envie uma Mensagem</h3>
+                    <form onsubmit="event.preventDefault(); showMessage();" class="space-y-4">
+                        <div>
+                            <label for="nome" class="block text-sm font-medium text-gray-700 mb-1">Nome Completo</label>
+                            <input type="text" id="nome" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-secondary focus:border-brand-secondary outline-none transition">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">E-mail</label>
+                                <input type="email" id="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-secondary focus:border-brand-secondary outline-none transition">
+                            </div>
+                            <div>
+                                <label for="telefone" class="block text-sm font-medium text-gray-700 mb-1">Telefone</label>
+                                <input type="tel" id="telefone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-secondary focus:border-brand-secondary outline-none transition">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="assunto" class="block text-sm font-medium text-gray-700 mb-1">Assunto</label>
+                            <select id="assunto" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-secondary focus:border-brand-secondary outline-none transition bg-white">
+                                <option>Orçamento de Projeto de Arquitetura</option>
+                                <option>Serviço de Fiscalização</option>
+                                <option>Consultoria Técnica</option>
+                                <option>Outros</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="mensagem" class="block text-sm font-medium text-gray-700 mb-1">Mensagem</label>
+                            <textarea id="mensagem" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-secondary focus:border-brand-secondary outline-none transition resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-primary hover:bg-brand-secondary text-white font-bold py-3 px-4 rounded-lg transition duration-300 flex justify-center items-center gap-2">
+                            <span>Enviar Mensagem</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div id="form-message" class="hidden mt-4 p-4 bg-green-50 text-green-700 rounded-lg border border-green-200 text-center">
+                        Obrigado! Sua mensagem foi enviada com sucesso. Entraremos em contato em breve.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0a1d33] text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                     <div class="text-white text-2xl font-bold tracking-tighter flex items-end mb-4">
+                        <i class="fa-solid fa-building mr-2 text-brand-secondary"></i>
+                        <div>
+                            CONSTRU<span class="text-brand-secondary">HORIZONT</span>
+                        </div>
+                    </div>
+                    <p class="text-sm mb-6 max-w-sm">
+                        Especialistas em transformar visões em realidade estruturada através de arquitetura inovadora e fiscalização rigorosa.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-secondary hover:text-white transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-secondary hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-secondary hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-white transition">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition">Sobre a Empresa</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition">Serviços</a></li>
+                        <li><a href="#projetos" class="hover:text-white transition">Portfólio</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">Serviços</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Arquitetura</a></li>
+                        <li><a href="#" class="hover:text-white transition">Fiscalização de Obras</a></li>
+                        <li><a href="#" class="hover:text-white transition">Gestão de Projetos</a></li>
+                        <li><a href="#" class="hover:text-white transition">Consultoria</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-xs">
+                <p>&copy; 2026 CONSTRUHORIZONT. Todos os direitos reservados.</p>
+                <div class="space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Termos de Uso</a>
+                    <a href="#" class="hover:text-white">Política de Privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Menu Mobile Toggle
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Fechar menu mobile ao clicar em um link
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Função para simular o envio do formulário sem usar alert()
+        function showMessage() {
+            const form = document.querySelector('form');
+            const messageBox = document.getElementById('form-message');
+            
+            // Oculta o formulário e mostra a mensagem de sucesso
+            form.style.display = 'none';
+            messageBox.classList.remove('hidden');
+            
+            // Retorna o formulário ao estado original após alguns segundos (opcional)
+            setTimeout(() => {
+                form.reset();
+                form.style.display = 'block';
+                messageBox.classList.add('hidden');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
